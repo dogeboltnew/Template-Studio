@@ -1,11 +1,12 @@
+
 {
-  "geode": "5.0.0",
+  "geode": "v6.1.0",
   "gd": {
-    "version": "2.2081"
+    "win": "2.209"
   },
   "id": "hopnaninay.template_studio",
   "name": "Template Studio",
   "version": "0.3.0",
   "developer": "Hopnaninay Studio",
-  "description": "A dark, blue-accented template library shell for the Geometry Dash editor."
+  "description": "A dark, blue-accented template library for Geometry Dash."
 }
